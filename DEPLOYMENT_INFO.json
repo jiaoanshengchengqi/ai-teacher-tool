@@ -1,0 +1,30 @@
+{
+  "github_repository": "https://github.com/YOUR_USERNAME/ai-teacher-tool",
+  "project_path": "C:\\Users\\l\\.openclaw\\workspace\\ai-teacher-tool",
+  "archive_path": "C:\\Users\\l\\.openclaw\\workspace\\ai-teacher-tool-complete.zip",
+  "test_accounts": [
+    {
+      "email": "test@example.com",
+      "password": "password123",
+      "type": "user"
+    },
+    {
+      "email": "admin@example.com",
+      "password": "admin123",
+      "type": "admin"
+    }
+  ],
+  "features": {
+    "free_trials": 5,
+    "price_per_use": 2,
+    "monthly_price": 19.9
+  },
+  "next_steps": [
+    "1. 创建GitHub仓库（见 GITHUB_SETUP.md）",
+    "2. 上传项目文件到GitHub",
+    "3. 选择云平台部署（见 DEPLOYMENT.md）",
+    "4. 配置数据库",
+    "5. 配置支付服务",
+    "6. 测试功能"
+  ]
+}
